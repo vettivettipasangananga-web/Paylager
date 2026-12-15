@@ -468,7 +468,7 @@ private fun TransactionForm(
                             trailingIcon = { androidx.compose.material3.ExposedDropdownMenuDefaults.TrailingIcon(appMenu) },
                             modifier = Modifier.menuAnchor().fillMaxWidth(),
                         )
-                        androidx.compose.material3.ExposedDropdownMenu(
+                        ExposedDropdownMenu(
                             expanded = appMenu,
                             onDismissRequest = { appMenu = false },
                         ) {
